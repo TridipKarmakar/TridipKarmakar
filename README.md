@@ -2,7 +2,7 @@ Hey 👋
 
 Nice to see you here!
 
-🎓 IIT Madras (IITM) Foundation Level Student  
+🎓 IIT Madras (IITM) Diploma Level Student  
 💻 Software Developer (in practice) | Data & Systems Builder  
 
 
